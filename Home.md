@@ -7,9 +7,9 @@
 * [Number64](https://github.com/tinysec/jsrt/wiki/Number64)
 
 ## build-in modules
-* assert
+* [assert](https://github.com/tinysec/jsrt/wiki/assert)
 * https://github.com/tinysec/jsrt/wiki/fs
 * [path](https://github.com/tinysec/jsrt/wiki/path)
 * [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
-* ctypes
-* serialize.js
+* [ctypes](https://github.com/tinysec/jsrt/wiki/ctypes)
+* [serialize.js](https://github.com/tinysec/jsrt/wiki/serialize.js)
