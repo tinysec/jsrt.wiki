@@ -1,7 +1,7 @@
 
 ## Global namespace object
 
-* process
+* [process](https://github.com/tinysec/jsrt/wiki/process)
 * [Buffer](https://github.com/tinysec/jsrt/wiki/Buffer)
 * [printf](https://github.com/tinysec/jsrt/wiki/printf) 
 * [Number64](https://github.com/tinysec/jsrt/wiki/Number64)
