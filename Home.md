@@ -8,7 +8,7 @@
 
 ## build-in modules
 * [assert](https://github.com/tinysec/jsrt/wiki/assert)
-* https://github.com/tinysec/jsrt/wiki/fs
+* [fs](https://github.com/tinysec/jsrt/wiki/fs)
 * [path](https://github.com/tinysec/jsrt/wiki/path)
 * [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
 * [ctypes](https://github.com/tinysec/jsrt/wiki/ctypes)
