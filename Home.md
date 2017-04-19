@@ -12,5 +12,4 @@
 * path
 * [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
 * ctypes
-* underscore
 * serialize.js
