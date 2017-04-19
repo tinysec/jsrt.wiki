@@ -10,7 +10,7 @@
 * assert
 * fs
 * path
-* ffi
+* [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
 * ctypes
 * underscore
 * serialize.js
