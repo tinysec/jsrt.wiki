@@ -5,6 +5,7 @@
 * [Buffer](https://github.com/tinysec/jsrt/wiki/Buffer)
 * [printf](https://github.com/tinysec/jsrt/wiki/printf) 
 * [Number64](https://github.com/tinysec/jsrt/wiki/Number64)
+* [console](https://github.com/tinysec/jsrt/wiki/console)
 
 ## build-in modules
 * [assert](https://github.com/tinysec/jsrt/wiki/assert)
