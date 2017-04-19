@@ -1,3 +1,3 @@
 * void printf(format , ...);
-* string printf(format , ...);
+* string sprintf(format , ...);
 * void KdPrint(format , ...);
