@@ -2,14 +2,14 @@
 ## Global namespace object
 
 * process
-* Buffer
-* printf , sprintf , KdPrint
-* Number64
+* [Buffer](https://github.com/tinysec/jsrt/wiki/Buffer)
+* [printf](https://github.com/tinysec/jsrt/wiki/printf) 
+* [Number64](https://github.com/tinysec/jsrt/wiki/Number64)
 
 ## build-in modules
 * assert
-* fs
-* path
+* https://github.com/tinysec/jsrt/wiki/fs
+* [path](https://github.com/tinysec/jsrt/wiki/path)
 * [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
 * ctypes
 * serialize.js
