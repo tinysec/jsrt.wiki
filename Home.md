@@ -13,3 +13,7 @@
 * [ffi](https://github.com/tinysec/jsrt/wiki/ffi)
 * [ctypes](https://github.com/tinysec/jsrt/wiki/ctypes)
 * [serialize.js](https://github.com/tinysec/jsrt/wiki/serialize.js)
+
+## [windbg-only](https://github.com/tinysec/jsrt/wiki/windbg)
+
+## [ida-only](https://github.com/tinysec/jsrt/wiki/ida-only)
