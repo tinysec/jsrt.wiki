@@ -17,6 +17,9 @@
 * [ctypes](https://github.com/tinysec/jsrt/wiki/ctypes)
 * [serialize.js](https://github.com/tinysec/jsrt/wiki/serialize.js)
 
+## 3rd build-in modules
+* [capstone](https://github.com/tinysec/jsrt/wiki/test-capstone)
+
 ## [windbg-only](https://github.com/tinysec/jsrt/wiki/windbg)
 
 ## [ida-only](https://github.com/tinysec/jsrt/wiki/ida-only)
